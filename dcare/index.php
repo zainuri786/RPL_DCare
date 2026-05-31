@@ -5,16 +5,26 @@ include 'koneksi.php';
 <!DOCTYPE html>
 <html lang="id">
 <head>
-...
-<!DOCTYPE html>
-<html lang="id">
-<head>
     <title>D-Care - Manajemen Diabetes Anda</title>
     <?php include 'components/head.php'; ?> 
 </head>
 <body id="app-body" class="bg-view-green transition-colors duration-1000 min-h-screen flex flex-col">
 
-    <?php include 'components/navbar_user.php'; ?>
+    <?php 
+        // Logika pemanggilan Navbar dinamis berdasarkan hak akses (Role)
+        if (isset($_SESSION['role'])) {
+            if ($_SESSION['role'] == 'admin') {
+                // Tampilkan menu khusus Admin
+                include 'components/navbar_admin.php';
+            } else if ($_SESSION['role'] == 'user') {
+                // Tampilkan menu User yang sudah login (tanpa tombol Login ungu)
+                include 'components/navbar_user.php';
+            }
+        } else {
+            // Jika belum login (Guest), tampilkan navbar user default (dengan tombol Login)
+            include 'components/navbar_user.php'; 
+        }
+    ?>
 
     <main class="flex-1 flex flex-col w-full relative">
         
