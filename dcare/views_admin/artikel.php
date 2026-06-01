@@ -1,5 +1,5 @@
 <!-- 2. KELOLA ARTIKEL / MANAJEMEN EDUKASI -->
-        <section id="view-artikel" class="admin-section hidden animate-fade-in w-full">
+        <section id="view-artikel" class="view-section hidden animate-fade-in w-full">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6 px-2">
                 <div>
                     <h1 class="text-3xl font-bold text-gray-900">Manajemen Edukasi</h1>

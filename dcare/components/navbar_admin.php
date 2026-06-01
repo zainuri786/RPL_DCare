@@ -11,9 +11,9 @@
         </div>
     </div>
 
-    <div class="hidden md:flex gap-6 lg:gap-8 text-sm font-semibold text-gray-800 items-center">
+    <div class="hidden md:flex gap-5 lg:gap-6 text-sm font-semibold text-gray-800 items-center">
         <button onclick="navigateAdmin('home')" id="nav-home" class="relative overflow-hidden group pb-1 text-blue-600">
-            <span class="transition-colors">Home</span>
+            <span class="transition-colors">Dashboard</span>
             <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transition-all"></span>
         </button>
         <button onclick="navigateAdmin('artikel')" id="nav-artikel" class="relative overflow-hidden group pb-1">
@@ -22,6 +22,14 @@
         </button>
         <button onclick="navigateAdmin('pengguna')" id="nav-pengguna" class="relative overflow-hidden group pb-1">
             <span class="group-hover:text-blue-600 transition-colors">Data Pengguna</span>
+            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
+        </button>
+        <button onclick="navigateAdmin('rekapanCekDini')" id="nav-rekapanCekDini" class="relative overflow-hidden group pb-1">
+            <span class="group-hover:text-blue-600 transition-colors">Rekap Cek Dini</span>
+            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
+        </button>
+        <button onclick="navigateAdmin('rekapanMonitoring')" id="nav-rekapanMonitoring" class="relative overflow-hidden group pb-1">
+            <span class="group-hover:text-blue-600 transition-colors">Rekap Monitoring</span>
             <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
         </button>
         

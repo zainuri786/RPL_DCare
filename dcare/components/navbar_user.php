@@ -8,8 +8,7 @@
         </span>
     </div>
 
-    <!-- Tambahan items-center agar nama dan tombol sejajar dengan menu -->
-    <div class="hidden md:flex gap-6 lg:gap-8 text-sm font-semibold text-gray-800 items-center">
+    <div class="hidden md:flex gap-6 lg:gap-8 text-sm font-semibold text-gray-800">
         <button onclick="navigateTo('home')" class="relative overflow-hidden group pb-1">
             <span class="group-hover:text-blue-600 transition-colors">Home</span>
             <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
@@ -30,29 +29,8 @@
             <span class="group-hover:text-blue-600 transition-colors">Chatbot</span>
             <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
         </button>
-        
-        <!-- === BAGIAN DINAMIS (AUTENTIKASI) === -->
-        <?php if(isset($_SESSION['id_user'])) : ?>
-            
-            <!-- Tampilan Jika User SUDAH Login -->
-            <div class="flex items-center gap-3 ml-2">
-                <span class="text-gray-700 bg-white/60 px-4 py-1.5 rounded-full border border-gray-200">
-                    <i class="fa-regular fa-user mr-1"></i> <?= $_SESSION['nama'] ?? 'User' ?>
-                </span>
-                <a href="proses/proses_logout.php" class="bg-red-500 text-white px-5 py-1.5 rounded-full font-bold hover:bg-red-600 transition-all shadow-md active:scale-95 flex items-center gap-2">
-                    <i class="fa-solid fa-right-from-bracket"></i> Logout
-                </a>
-            </div>
-
-        <?php else : ?>
-            
-            <!-- Tampilan Jika User BELUM Login (Guest) -->
-            <button onclick="navigateTo('login')" class="bg-[#6b4cde] text-white px-5 py-1.5 ml-2 rounded-full font-bold hover:bg-purple-700 transition-all shadow-md active:scale-95 flex items-center gap-2">
-                <i class="fa-solid fa-right-to-bracket"></i> Login
-            </button>
-            
-        <?php endif; ?>
-        <!-- =================================== -->
-        
+        <button onclick="navigateTo('login')" class="bg-[#6b4cde] text-white px-5 py-1.5 ml-2 rounded-full font-bold hover:bg-purple-700 transition-all shadow-md active:scale-95 flex items-center gap-2">
+            <i class="fa-solid fa-right-to-bracket"></i> Login
+        </button>
     </div>
 </nav>

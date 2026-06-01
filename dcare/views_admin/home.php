@@ -1,5 +1,5 @@
 <!-- 1. HOME / DASHBOARD PANTAUAN -->
-        <section id="view-home" class="admin-section animate-fade-in space-y-6 w-full">
+        <section id="view-home" class="view-section hidden animate-fade-in space-y-6 w-full">
             <div class="text-center md:text-left mb-6">
                 <h1 class="text-3xl font-bold text-gray-900">Dashboard Pantauan</h1>
                 <p class="text-gray-600 mt-1 font-medium">Ringkasan aktivitas dan data kesehatan pengguna aplikasi D-Care.</p>

@@ -1,5 +1,5 @@
 <!-- 3. DATA PENGGUNA -->
-        <section id="view-pengguna" class="admin-section hidden animate-fade-in w-full">
+        <section id="view-pengguna" class="view-section hidden animate-fade-in w-full">
             <div class="mb-6 px-2">
                 <h1 class="text-3xl font-bold text-gray-900">Manajemen Data Pengguna</h1>
                 <p class="text-gray-600 mt-1 font-medium">Daftar pengguna (Pasien/User) yang terdaftar dalam sistem D-Care.</p>
